@@ -1,3 +1,15 @@
 .env
 __pycache__/
 *.pyc
+
+# Local, generated and secret files
+venv/
+.venv/
+env/
+*.sqlite3
+logs/
+*.log
+nohup.out
+node_modules/
+.vscode/
+.DS_Store
